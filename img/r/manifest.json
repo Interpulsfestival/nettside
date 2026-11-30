@@ -56,6 +56,15 @@
 1067
 ]
 },
+"henriette-eilertsen-portrett": {
+"w": 1200,
+"h": 1044,
+"ws": [
+480,
+800,
+1200
+]
+},
 "interpuls24-03172": {
 "w": 1600,
 "h": 1068,
@@ -230,16 +239,6 @@
 1600
 ]
 },
-"jazz-kollasj": {
-"w": 1600,
-"h": 1199,
-"ws": [
-480,
-800,
-1200,
-1600
-]
-},
 "johannes-nikolai-aas-portrett": {
 "w": 1080,
 "h": 1293,
@@ -313,6 +312,15 @@
 ]
 },
 "m-sverre": {
+"w": 1066,
+"h": 1600,
+"ws": [
+480,
+800,
+1066
+]
+},
+"mats-eilertsen-portrett": {
 "w": 1066,
 "h": 1600,
 "ws": [
@@ -786,6 +794,15 @@
 "tora-augestad-portrett": {
 "w": 1200,
 "h": 728,
+"ws": [
+480,
+800,
+1200
+]
+},
+"torben-snekkestad-portrett": {
+"w": 1200,
+"h": 900,
 "ws": [
 480,
 800,
