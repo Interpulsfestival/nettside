@@ -20,6 +20,12 @@
   to = "/en/program/2027"
   status = 302
 
+# Korte adresser til QR-koder i annonser (302, slik at målet kan endres senere)
+[[redirects]]
+  from = "/kk"
+  to = "/program/2027?utm_source=klassekampen"
+  status = 302
+
 # Gamle adresser fra forrige nettside (gjelder bare stier som ikke finnes som filer)
 [[redirects]]
   from = "/program/*"
