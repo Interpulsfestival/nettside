@@ -440,6 +440,9 @@ img{height:auto}
 .passbox > div{max-width:64ch;min-width:0}.passbox b{font-size:1.1rem}.passbox p{color:var(--mist);margin-top:6px;font-size:.95rem}
 .tbaday{color:var(--accent);font-weight:700;font-size:1.25rem;padding-top:4px}
 .day li.tbaday{display:block;font-size:1rem}
+/* merke/logo oppå konsertbildet (f.eks. Relæxt) */
+.event .img,.concert .cimg{position:relative}
+.event .img img.badge,.concert .cimg img.badge{position:absolute;top:10px;right:10px;width:26%;max-width:150px;height:auto;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
 /* Ticketmaster-bilder (2048 × 1152) vises i 16:9 så tekst og navn ikke beskjæres */
 .event .img:has(img[src*="/tm-"]),.concert .cimg:has(img[src*="/tm-"]){aspect-ratio:16/9}
 .event .img:has(img[src*="/tm-"]){align-self:start}
