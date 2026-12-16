@@ -112,6 +112,9 @@ img{height:auto}
 .passbox > div{max-width:64ch;min-width:0}.passbox b{font-size:1.1rem}.passbox p{color:var(--mist);margin-top:6px;font-size:.95rem}
 .tbaday{color:var(--accent);font-weight:700;font-size:1.25rem;padding-top:4px}
 .day li.tbaday{display:block;font-size:1rem}
+/* merke/logo oppå konsertbildet (f.eks. Relæxt) */
+.event .img,.concert .cimg{position:relative}
+.event .img img.badge,.concert .cimg img.badge{position:absolute;top:10px;right:10px;width:26%;max-width:150px;height:auto;aspect-ratio:1;object-fit:contain;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
 /* Ticketmaster-bilder (2048 × 1152) vises i 16:9 så tekst og navn ikke beskjæres */
 .event .img:has(img[src*="/tm-"]),.concert .cimg:has(img[src*="/tm-"]){aspect-ratio:16/9}
 .event .img:has(img[src*="/tm-"]){align-self:start}
@@ -449,7 +452,7 @@ for(const lang of ["no","en"]){
   <section style="padding-top:24px"><div class="wrap">
     ${P.prelim?`<p class="notice">${T.prelim}</p>`:""}
     <div class="concert">
-      <div class="cimg"><img src="/img/${e.img}.jpg" alt=""${e.pos?` style="object-position:${e.pos}"`:""}></div>
+      <div class="cimg"><img src="/img/${e.img}.jpg" alt=""${e.pos?` style="object-position:${e.pos}"`:""}>${e.badge?`<img class="badge" src="/img/${e.badge}.png" alt="${A.esc(A.L(e.badgeAlt||{no:"",en:""}))}" width="360" height="360">`:""}</div>
       <div>
         <div class="time">${A.L(d.d)} ${esc(d.date)} · ${e.t}${d.theme?` · ${A.L(d.theme)}`:""}</div>
         <div class="who">${A.whoLinks(e.who, y)}</div>
