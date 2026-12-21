@@ -26,6 +26,11 @@
   to = "/program/2027?utm_source=klassekampen"
   status = 302
 
+[[redirects]]
+  from = "/lmd"
+  to = "/?utm_source=lmd"
+  status = 302
+
 # Gamle adresser fra forrige nettside (gjelder bare stier som ikke finnes som filer)
 [[redirects]]
   from = "/program/*"
